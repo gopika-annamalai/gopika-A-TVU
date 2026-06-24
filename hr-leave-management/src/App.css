@@ -1,0 +1,124 @@
+.container {
+    width: 700px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #1565C0;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #2196F3;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.filter {
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #f8f9fa;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.approveBtn {
+    flex: 1;
+    background: green;
+    color: white;
+    font-size: 17px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.rejectBtn {
+    flex: 1;
+    background: red;
+    color: white;
+    font-size: 17px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.approved,
+.pending,
+.rejected {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 15px;
+    color: white;
+}
+
+.approved {
+    background: green;
+}
+
+.pending {
+    background: orange;
+}
+
+.rejected {
+    background: red;
+}
